@@ -527,3 +527,176 @@ img {
     direction: ltr;
     text-align: center;
 }
+
+/* ==============================
+   POLYMER KNOWLEDGE CENTER
+============================== */
+
+.knowledge {
+    background: var(--white);
+}
+
+.knowledge-article {
+    max-width: 900px;
+    margin: 55px auto;
+    padding: 35px;
+    background: var(--gray-100);
+    border-radius: var(--radius-lg);
+    text-align: right;
+    line-height: 2.2;
+}
+
+.knowledge-article h3,
+.knowledge-types h3 {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.knowledge-article h4 {
+    color: var(--primary-dark);
+    margin: 25px 0 10px;
+    font-size: 1.15rem;
+}
+
+.knowledge-article p,
+.knowledge-types > p {
+    color: var(--gray-700);
+    margin-bottom: 18px;
+    line-height: 2.2;
+}
+
+.knowledge-article ul {
+    padding-right: 25px;
+    color: var(--gray-700);
+}
+
+.knowledge-article li {
+    margin-bottom: 10px;
+}
+
+.knowledge-types {
+    max-width: 1100px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.knowledge-types > p {
+    margin-bottom: 30px;
+}
+
+.knowledge-card {
+    background: var(--gray-100);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    margin-bottom: 18px;
+    text-align: right;
+    transition: var(--transition);
+}
+
+.knowledge-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.knowledge-card h4 {
+    color: var(--primary);
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.knowledge-card p {
+    color: var(--gray-700);
+    line-height: 2.1;
+}
+
+@media (max-width: 768px) {
+
+    .knowledge-article {
+        padding: 22px;
+        margin: 35px auto;
+    }
+
+    .knowledge-types {
+        margin: 45px auto;
+    }
+
+    .knowledge-article h3,
+    .knowledge-types h3 {
+        font-size: 1.3rem;
+    }
+
+    .knowledge-card {
+        padding: 20px;
+    }
+
+}
+/* =========================
+   RAGA POLYMER - PRODUCTS
+========================= */
+
+.product-placeholder {
+    width: min(100%, 1100px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    padding: 0;
+    background: transparent;
+    border: none;
+    text-align: right;
+}
+
+.product-placeholder .knowledge-card {
+    margin-bottom: 0;
+    background: var(--white);
+}
+
+.product-placeholder .knowledge-card h3 {
+    color: var(--primary);
+    font-size: 21px;
+    margin: 14px 0;
+}
+
+.product-placeholder .knowledge-card ul {
+    padding-right: 22px;
+    margin-top: 15px;
+    color: var(--gray-700);
+    line-height: 2.2;
+    font-size: 13px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact {
+    background: var(--gray-100);
+}
+
+.contact .knowledge-card {
+    max-width: 760px;
+    margin-inline: auto;
+    background: var(--white);
+}
+
+.contact .knowledge-card p {
+    margin-bottom: 10px;
+}
+
+/* =========================
+   MOBILE PRODUCTS
+========================= */
+
+@media (max-width: 768px) {
+
+    .product-placeholder {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .contact .knowledge-card {
+        padding: 22px;
+    }
+
+}
