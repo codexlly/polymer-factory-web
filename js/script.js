@@ -1,17 +1,21 @@
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 
-menuToggle.addEventListener("click", () => {
-    const isOpen = navMenu.classList.toggle("show");
+if (menuToggle && navMenu) {
 
-    menuToggle.setAttribute("aria-expanded", isOpen);
-});
+    menuToggle.addEventListener("click", () => {
+        const isOpen = navMenu.classList.toggle("show");
 
-const navLinks = navMenu.querySelectorAll("a");
-
-navLinks.forEach(link => {
-    link.addEventListener("click", () => {
-        navMenu.classList.remove("show");
-        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-expanded", isOpen);
     });
-});
+
+    const navLinks = navMenu.querySelectorAll("a");
+
+    navLinks.forEach(link => {
+        link.addEventListener("click", () => {
+            navMenu.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+
+}

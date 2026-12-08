@@ -337,3 +337,23 @@
     }
 
 }
+@media (max-width: 768px) {
+
+    /* Product cards */
+    .product-placeholder {
+        padding: 0;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .product-placeholder .knowledge-card {
+        width: 100%;
+        margin: 0;
+    }
+
+    /* Product page headings */
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
