@@ -357,3 +357,172 @@
     }
 
 }
+/* =================================
+   RAGA POLYMER - INQUIRY FORM
+================================= */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+.contact-grid .knowledge-card {
+    width: 100%;
+    padding: 32px;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+.contact-grid h3 {
+    font-size: 21px;
+    color: var(--primary);
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.contact-grid p {
+    font-size: 14px;
+    line-height: 2.1;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* FORM */
+
+.inquiry-card form {
+    width: 100%;
+}
+
+.inquiry-card .form-group {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 20px;
+}
+
+.inquiry-card label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gray-700);
+}
+
+.inquiry-card input,
+.inquiry-card select,
+.inquiry-card textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    border: 1px solid #dce4df;
+    border-radius: 8px;
+    background: #fbfcfb;
+    color: #263b32;
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.8;
+    outline: none;
+    transition: 0.25s ease;
+}
+
+.inquiry-card input:focus,
+.inquiry-card select:focus,
+.inquiry-card textarea:focus {
+    border-color: var(--primary);
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(23, 77, 59, 0.08);
+}
+
+.inquiry-card textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.inquiry-card button {
+    width: 100%;
+    min-height: 50px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.inquiry-card .form-note {
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--gray-700);
+    text-align: center;
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
+    .contact-grid {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 18px;
+    }
+
+    .contact-grid .knowledge-card {
+        padding: 24px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        width: 100%;
+    }
+
+    .contact-grid .knowledge-card {
+        width: 100%;
+        min-width: 0;
+        padding: 22px 18px;
+        margin: 0;
+    }
+
+    .contact-grid h3 {
+        font-size: 19px;
+    }
+
+    .inquiry-card input,
+    .inquiry-card select,
+    .inquiry-card textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .inquiry-card button {
+        min-height: 48px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+    .contact-grid .knowledge-card {
+        padding: 18px 14px;
+    }
+
+    .inquiry-card .form-group {
+        margin-bottom: 16px;
+    }
+}
