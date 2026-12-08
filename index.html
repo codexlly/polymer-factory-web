@@ -528,75 +528,151 @@
 
 
         <!-- Contact -->
-        <section class="contact section-padding" id="contact">
+       <section class="contact section-padding" id="contact">
 
-            <div class="container">
+    <div class="container">
 
-                <div class="section-top">
+        <div class="section-top">
 
-                    <span class="section-label">
-                        CONTACT & BUSINESS INQUIRIES
-                    </span>
+            <span class="section-label">
+                CONTACT & BUSINESS INQUIRIES
+            </span>
 
-                    <h2>شروع همکاری با راگا پلیمر</h2>
+            <h2>شروع همکاری با راگا پلیمر</h2>
 
-                    <p>
-                        برای استعلام قیمت، سفارش عمده یا درخواست
-                        نمونه محصول با ما در ارتباط باشید.
-                    </p>
+            <p>
+                برای استعلام قیمت، سفارش عمده یا درخواست
+                نمونه محصول با ما در ارتباط باشید.
+            </p>
 
-                </div>
+        </div>
 
-                <div class="knowledge-card">
+        <div class="contact-grid">
 
-                    <h3>اطلاعات سفارش</h3>
+            <!-- Contact Information -->
+            <div class="knowledge-card contact-info">
 
-                    <p>
-                        حداقل میزان سفارش: ۵۰۰ کیلوگرم
-                    </p>
+                <h3>اطلاعات سفارش</h3>
 
-                    <p>
-                        ظرفیت اسمی تولید: حدود ۶۰ تن در ماه
-                    </p>
+                <p>حداقل میزان سفارش: ۵۰۰ کیلوگرم</p>
+                <p>ظرفیت اسمی تولید: حدود ۶۰ تن در ماه</p>
+                <p>امکان ارسال نمونه محصول وجود دارد.</p>
+                <p>محل فعالیت: شهرری، تهران، ایران</p>
 
-                    <p>
-                        امکان ارسال نمونه محصول وجود دارد.
-                    </p>
-
-                    <p>
-                        محل فعالیت: شهرری، تهران، ایران
-                    </p>
+                <div class="contact-links">
 
                     <a href="tel:+989124924112" class="text-link">
                         تماس تلفنی: 0912 492 4112
                     </a>
 
-                    <br>
-
                     <a href="https://wa.me/989124924112"
                        class="text-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                        ارتباط در واتساپ
-                        <span>←</span>
+                        ارتباط در واتساپ ←
                     </a>
-
-                    <br>
 
                     <a href="https://www.instagram.com/ragapolymerr/"
                        class="text-link"
                        target="_blank"
                        rel="noopener noreferrer">
-                        صفحه اینستاگرام راگا پلیمر
-                        <span>←</span>
+                        اینستاگرام راگا پلیمر ←
                     </a>
 
                 </div>
 
             </div>
 
-        </section>
+            <!-- Inquiry Form -->
+            <div class="knowledge-card inquiry-card">
 
+                <h3>فرم استعلام قیمت</h3>
+
+                <p>
+                    اطلاعات خود را وارد کنید تا درخواست شما
+                    بررسی شود.
+                </p>
+
+                <form id="inquiryForm" action="#" method="post">
+
+                    <div class="form-group">
+                        <label for="customerName">نام و نام خانوادگی</label>
+                        <input
+                            type="text"
+                            id="customerName"
+                            name="customer_name"
+                            placeholder="نام شما"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="companyName">نام کارخانه یا مجموعه</label>
+                        <input
+                            type="text"
+                            id="companyName"
+                            name="company_name"
+                            placeholder="نام مجموعه">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">شماره تماس یا واتساپ</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="شماره تماس"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="product">محصول موردنظر</label>
+                        <select id="product" name="product" required>
+                            <option value="">انتخاب محصول</option>
+                            <option value="HDPE">گرانول HDPE</option>
+                            <option value="PP">گرانول PP</option>
+                            <option value="Both">هر دو محصول</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">مقدار موردنیاز (کیلوگرم)</label>
+                        <input
+                            type="number"
+
+id="quantity"
+                            name="quantity"
+                            min="500"
+                            step="100"
+                            placeholder="مثلاً 1000"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">توضیحات تکمیلی</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="توضیحات یا نیازمندی‌های خود را بنویسید..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        ارسال درخواست
+                    </button>
+
+                    <p class="form-note">
+                        حداقل میزان سفارش ۵۰۰ کیلوگرم است.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
     </main>
 
 
